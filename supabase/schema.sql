@@ -52,6 +52,13 @@ create policy "proto hewan update" on hewan for update to anon using (true) with
 create policy "proto pengajuan select" on pengajuan for select to anon using (true);
 create policy "proto pengajuan insert" on pengajuan for insert to anon with check (true);
 
+-- Hak akses dasar untuk role anon/authenticated.
+-- RLS policy di atas TIDAK cukup: tanpa GRANT, request memakai anon key tetap
+-- ditolak 401 "permission denied for table ...". Jalankan blok ini sekali.
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on all tables in schema public to anon, authenticated;
+grant usage, select on all sequences in schema public to anon, authenticated;
+
 -- Bucket foto (publik) untuk unggahan foto laporan
 insert into storage.buckets (id, name, public) values ('foto-hewan','foto-hewan', true)
   on conflict (id) do nothing;
