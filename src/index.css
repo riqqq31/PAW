@@ -8,10 +8,14 @@
   }
 
   body {
-    @apply bg-cream text-ink antialiased;
+    @apply bg-paper text-ink antialiased;
+  }
+
+  ::selection {
+    @apply bg-forest/20 text-ink;
   }
 
   :focus-visible {
-    @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-cream;
+    @apply outline-none ring-2 ring-forest ring-offset-2 ring-offset-paper;
   }
 }

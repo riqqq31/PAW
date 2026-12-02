@@ -4,14 +4,16 @@ import { Link, NavLink } from 'react-router-dom'
 const LINKS = [
   { to: '/', label: 'Beranda', end: true },
   { to: '/lapor', label: 'Lapor' },
-  { to: '/hewan', label: 'Daftar Hewan' },
-  { to: '/katalog', label: 'Katalog Adopsi' },
+  { to: '/hewan', label: 'Hewan' },
+  { to: '/katalog', label: 'Katalog' },
 ]
 
 function linkClass({ isActive }) {
   return [
-    'block rounded-lg px-3 py-2 text-sm font-medium transition-colors',
-    isActive ? 'bg-brand-50 text-brand-700' : 'text-ink/70 hover:bg-brand-50 hover:text-brand-700',
+    'block px-2 py-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] transition-colors',
+    isActive
+      ? 'text-ink underline decoration-forest decoration-2 underline-offset-4'
+      : 'text-muted hover:text-ink',
   ].join(' ')
 }
 
@@ -19,18 +21,18 @@ export default function Navbar() {
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-20 border-b border-ink/10 bg-cream/95 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-rule bg-paper/95 backdrop-blur">
       <nav
-        className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3"
+        className="mx-auto flex max-w-4xl items-center justify-between gap-4 px-4 py-2.5"
         aria-label="Navigasi utama"
       >
-        <Link to="/" className="text-lg font-extrabold tracking-tight text-brand-700">
+        <Link to="/" className="font-display text-lg font-bold tracking-tight text-ink">
           PawCare
         </Link>
 
         <button
           type="button"
-          className="rounded-lg border border-ink/15 px-3 py-2 text-sm font-medium sm:hidden"
+          className="border border-rule px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-ink sm:hidden"
           aria-expanded={open}
           aria-controls="menu-utama"
           onClick={() => setOpen((value) => !value)}
@@ -50,7 +52,7 @@ export default function Navbar() {
       </nav>
 
       {open ? (
-        <ul id="menu-utama" className="space-y-1 border-t border-ink/10 px-4 py-3 sm:hidden">
+        <ul id="menu-utama" className="border-t border-rule px-4 py-2 sm:hidden">
           {LINKS.map((link) => (
             <li key={link.to}>
               <NavLink

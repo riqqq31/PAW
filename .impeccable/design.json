@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T14:20:00+07:00",
+  "title": "Design System: PawCare",
+  "extensions": {
+    "colorMeta": {
+      "forest": {
+        "role": "primary",
+        "displayName": "Forest Validation",
+        "canonical": "#2E5B45",
+        "tonalRamp": ["#1a3327", "#305f48", "#448867", "#5cad85", "#85c1a4", "#aed6c2", "#d0e7dc", "#eef6f2"]
+      },
+      "stamp": {
+        "role": "secondary",
+        "displayName": "Vermilion Stamp",
+        "canonical": "#A3311F",
+        "tonalRamp": ["#40130c", "#782417", "#ab3421", "#d84831", "#e27665", "#eba498", "#f4cac3", "#fbecea"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Ivory Desk",
+        "canonical": "#E9E4DA",
+        "tonalRamp": ["#30291d", "#5a4d35", "#806f4c", "#a48f65", "#bbab8c", "#d1c7b2", "#e4ded2", "#f5f3ef"]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Record Stock",
+        "canonical": "#FCFAF4",
+        "tonalRamp": ["#3c3110", "#705c1f", "#a0832c", "#cba83f", "#d8bd6f", "#e5d39f", "#f0e5c7", "#faf6eb"]
+      },
+      "strip": {
+        "role": "neutral",
+        "displayName": "Header Tint",
+        "canonical": "#F4F0E6",
+        "tonalRamp": ["#352d17", "#63532c", "#8e773e", "#b49955", "#c7b27f", "#daccaa", "#e9e1cd", "#f7f4ed"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Iron Ink",
+        "canonical": "#1D1B17",
+        "tonalRamp": ["#2b2822", "#504a3f", "#726a5a", "#938976", "#aea799", "#c9c4bb", "#dfddd7", "#f4f3f1"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Faded Carbon",
+        "canonical": "#6B6459",
+        "tonalRamp": ["#2a2723", "#4e4941", "#6f685d", "#908779", "#aca59b", "#c7c3bc", "#dfdcd8", "#f3f3f1"]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Ruled Line",
+        "canonical": "#BDB5A4",
+        "tonalRamp": ["#2c2820", "#534b3c", "#766c56", "#988c71", "#b2a895", "#ccc5b8", "#e1ddd6", "#f4f3f0"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Judul halaman dan angka ringkasan; Bitter 700, 24px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Subjudul bagian; Bitter 700, 16px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraf, isian kartu, dan tombol; Public Sans 400–600, 14px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Label isian, kepala kartu, dan tombol; Public Sans 600 kapital 9–10px."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Transisi warna 150ms pada tombol dan tautan; tidak ada animasi masuk."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Aksi utama selebar kolom, mis. Lapor hewan terlantar.",
+      "html": "<button class=\"ds-btn-primary\">Lapor hewan terlantar</button>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:#2E5B45; color:#FCFAF4; border:0; border-radius:0; padding:10px 16px; font-family:'Public Sans',system-ui,sans-serif; font-size:14px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; transition:background-color 150ms cubic-bezier(0.4,0,0.2,1); } .ds-btn-primary:hover { background:rgba(46,91,69,0.9); } .ds-btn-primary:focus-visible { outline:none; box-shadow:0 0 0 2px #2E5B45, 0 0 0 4px #E9E4DA; } .ds-btn-primary:disabled { opacity:0.5; cursor:not-allowed; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Aksi pendamping bergaris, mis. Lihat katalog adopsi.",
+      "html": "<button class=\"ds-btn-secondary\">Lihat katalog adopsi</button>",
+      "css": ".ds-btn-secondary { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:#FCFAF4; color:#1D1B17; border:1px solid #BDB5A4; border-radius:0; padding:10px 16px; font-family:'Public Sans',system-ui,sans-serif; font-size:14px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; transition:background-color 150ms cubic-bezier(0.4,0,0.2,1); } .ds-btn-secondary:hover { background:#F4F0E6; } .ds-btn-secondary:focus-visible { outline:none; box-shadow:0 0 0 2px #2E5B45, 0 0 0 4px #E9E4DA; }"
+    },
+    {
+      "name": "Status Stamp",
+      "kind": "custom",
+      "refersTo": "status-stamp",
+      "description": "Cap karet bertanggal, miring −2°, satu per kartu hewan.",
+      "html": "<span class=\"ds-stamp\"><span class=\"ds-stamp-status\">Siap Diadopsi</span><span class=\"ds-stamp-date\">27 Nov 2026</span></span>",
+      "css": ".ds-stamp { display:inline-block; transform:rotate(-2deg); background:#FCFAF4; border:2px solid #2E5B45; border-radius:0; padding:4px 10px; text-align:center; } .ds-stamp-status { display:block; font-family:'Bitter',Georgia,serif; font-size:10px; font-weight:700; line-height:1; letter-spacing:0.12em; text-transform:uppercase; color:#2E5B45; } .ds-stamp-date { display:block; margin-top:4px; font-family:'Public Sans',system-ui,sans-serif; font-size:8px; font-weight:500; letter-spacing:0.1em; font-variant-numeric:tabular-nums; text-transform:uppercase; color:#2E5B45; opacity:0.8; }"
+    },
+    {
+      "name": "Animal Card",
+      "kind": "card",
+      "refersTo": "animal-card",
+      "description": "Kartu rekam bernomor: kepala strip, isian bergaris titik, cap status di kaki.",
+      "html": "<article class=\"ds-animal-card\"><div class=\"ds-card-head\"><span>Kartu hewan</span><b>No. 005</b></div><dl class=\"ds-card-fields\"><dt>Hewan</dt><dd>Kucing</dd><dt>Usia</dt><dd>Belum diketahui</dd><dt>Lokasi</dt><dd>Depan minimarket Lippo Cikarang</dd></dl><p class=\"ds-card-note\">Induk kucing dengan dua anak, butuh penampungan.</p><div class=\"ds-card-foot\"><span class=\"ds-stamp\"><span class=\"ds-stamp-status\" style=\"color:#A3311F\">Baru</span><span class=\"ds-stamp-date\" style=\"color:#A3311F\">1 Des 2026</span></span><a class=\"ds-card-link\" href=\"#\">Lihat detail</a></div></article>",
+      "css": ".ds-animal-card { display:flex; flex-direction:column; background:#FCFAF4; color:#1D1B17; border:1px solid #BDB5A4; border-radius:0; } .ds-card-head { display:flex; align-items:center; justify-content:space-between; background:#F4F0E6; border-bottom:1px solid #BDB5A4; padding:6px 12px; font-family:'Public Sans',system-ui,sans-serif; font-size:9px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#6B6459; } .ds-card-head b { font-family:'Bitter',Georgia,serif; font-size:12px; letter-spacing:0; color:#1D1B17; } .ds-card-fields { display:grid; grid-template-columns:64px 1fr; margin:0; padding:8px 12px 0; } .ds-card-fields dt { border-bottom:1px dotted #BDB5A4; padding:6px 0; font-family:'Public Sans',system-ui,sans-serif; font-size:9px; letter-spacing:0.1em; text-transform:uppercase; color:#6B6459; } .ds-card-fields dd { margin:0; border-bottom:1px dotted #BDB5A4; padding:6px 0 6px 8px; font-family:'Public Sans',system-ui,sans-serif; font-size:12px; } .ds-card-note { margin:0; padding:8px 12px 0; font-family:'Public Sans',system-ui,sans-serif; font-size:12px; line-height:1.5; color:#6B6459; } .ds-card-foot { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; padding:12px; margin-top:auto; } .ds-card-link { font-family:'Public Sans',system-ui,sans-serif; font-size:12px; font-weight:600; color:#2E5B45; text-decoration:underline; text-underline-offset:4px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Bilah lengket dengan wordmark slab dan tautan kapital; dilipat menjadi tombol Menu di mobile.",
+      "html": "<header class=\"ds-nav\"><span class=\"ds-nav-brand\">PawCare</span><nav class=\"ds-nav-links\"><a class=\"ds-nav-link ds-nav-link-active\" href=\"#\">Beranda</a><a class=\"ds-nav-link\" href=\"#\">Lapor</a><a class=\"ds-nav-link\" href=\"#\">Hewan</a><a class=\"ds-nav-link\" href=\"#\">Katalog</a></nav></header>",
+      "css": ".ds-nav { display:flex; align-items:center; justify-content:space-between; gap:16px; background:rgba(233,228,218,0.95); border-bottom:1px solid #BDB5A4; padding:10px 16px; } .ds-nav-brand { font-family:'Bitter',Georgia,serif; font-size:18px; font-weight:700; color:#1D1B17; } .ds-nav-links { display:flex; align-items:center; gap:4px; } .ds-nav-link { display:block; padding:6px 8px; font-family:'Public Sans',system-ui,sans-serif; font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:#6B6459; text-decoration:none; } .ds-nav-link:hover { color:#1D1B17; } .ds-nav-link-active { color:#1D1B17; text-decoration:underline; text-decoration-color:#2E5B45; text-decoration-thickness:2px; text-underline-offset:4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Buku Kesehatan Hewan",
+    "overview": "PawCare terlihat seperti buku kesehatan hewan di klinik: tumpukan kartu rekam bertanggal di atas meja, bukan deretan kartu aplikasi. Setiap laporan warga menjadi satu kartu bernomor; setiap perubahan status menjadi cap karet yang menempel dan membawa tanggalnya sendiri. Data dibaca sebagai isian formulir — label kapital kecil, garis titik, angka tabular — sehingga pelapor, relawan, dan calon adopter membaca benda yang sama. Permukaannya kertas: bidang gading, tinta hitam, dan satu warna cap. Tidak ada bayangan, tidak ada sudut membulat, tidak ada gradien. Kedalaman datang dari lapisan tonal dan dari cap yang duduk miring di atas kertas. Karakter yang ditolak: kartu aplikasi bersudut lembut dengan foto besar dan pil status berwarna.",
+    "keyCharacteristics": [
+      "Kartu bernomor dengan kepala strip dan isian bergaris titik.",
+      "Cap status miring −2°, bertanggal, satu per kartu.",
+      "Bidang gading rata tanpa bayangan dan tanpa radius.",
+      "Slab serif untuk judul, sans humanis untuk data, kapital ber-tracking untuk label.",
+      "Aksi utama hijau tua selebar kolom; aksi kedua bergaris."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "Merah cap hanya untuk keadaan yang menuntut perhatian: status baru dan galat. Jangan memakainya untuk dekorasi atau untuk status yang sudah tuntas.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dated Stamp Rule",
+        "body": "Warna status tidak pernah berdiri sendiri; teks status dan tanggalnya selalu ikut tercetak. Kalau salah satu hilang, capnya bukan cap.",
+        "section": "typography"
+      },
+      {
+        "name": "The Serial Rule",
+        "body": "Nomor kartu dan tanggal memakai angka tabular. Nomor adalah identitas yang dikutip relawan di percakapan; jangan biarkan lebarnya melompat.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do cetak tanggal di bawah setiap cap status, diambil dari updated_at.",
+      "Do pertahankan kepala kartu strip dan nomor seri No. 00X di setiap kartu.",
+      "Do pakai radius 0, garis 1px, dan latar tonal untuk memisahkan bidang.",
+      "Do biarkan lokasi membungkus penuh; jangan potong dengan elipsis.",
+      "Do pakai tabular-nums untuk nomor, tanggal, dan angka ringkasan."
+    ],
+    "donts": [
+      "Don't menambah box-shadow, gradien, atau sudut membulat.",
+      "Don't mengganti cap dengan pil status berwarna atau badge tanpa tanggal.",
+      "Don't memakai merah cap untuk status yang sudah tuntas atau untuk hiasan.",
+      "Don't membuat pola kartu ikon + judul + teks; kartu di sini adalah rekam, bukan kontainer generik.",
+      "Don't menaruh kicker atau label kecil di atas judul halaman; judul berdiri sendiri."
+    ]
+  }
+}

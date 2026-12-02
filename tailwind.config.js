@@ -4,23 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        cream: '#FBF7F2',
-        ink: '#2E2A26',
-        brand: {
-          50: '#FDF1EC',
-          100: '#FADFD4',
-          200: '#F3BEAA',
-          300: '#EB9A7D',
-          400: '#E1795A',
-          500: '#D25F3E',
-          600: '#B44A2C',
-          700: '#8F3921',
-          800: '#6B2A18',
-          900: '#4B1D10',
-        },
+        paper: '#E9E4DA',
+        card: '#FCFAF4',
+        strip: '#F4F0E6',
+        ink: '#1D1B17',
+        muted: '#6B6459',
+        rule: '#BDB5A4',
+        stamp: '#A3311F',
+        forest: '#2E5B45',
       },
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['"Public Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['Bitter', 'ui-serif', 'Georgia', 'serif'],
       },
     },
   },

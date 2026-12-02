@@ -1,7 +1,7 @@
 const VARIANTS = {
-  primary: 'bg-brand-600 text-white hover:bg-brand-700',
-  secondary: 'bg-white text-ink border border-brand-200 hover:bg-brand-50',
-  ghost: 'text-brand-700 hover:bg-brand-50',
+  primary: 'bg-forest text-card hover:bg-forest/90',
+  secondary: 'bg-card text-ink border border-rule hover:bg-strip',
+  ghost: 'text-forest hover:bg-forest/10',
 }
 
 const SIZES = {
@@ -22,8 +22,8 @@ export default function Button({
     <Tag
       type={type}
       className={[
-        'inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-colors',
-        'disabled:cursor-not-allowed disabled:opacity-60',
+        'inline-flex items-center justify-center gap-2 font-semibold uppercase tracking-[0.08em] transition-colors',
+        'disabled:cursor-not-allowed disabled:opacity-50',
         VARIANTS[variant],
         SIZES[size],
         className,
